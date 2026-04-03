@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITC Events</title>
+  <meta
+    name="description"
+    content="Explore upcoming and past ITC events with an interactive showcase."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-body" data-page="events">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="ITC home">
+        <span class="brand-mark">
+          <img
+            class="brand-logo"
+            src="https://itc.gymkhana.iitb.ac.in/static/mainwebsite/ITClogoWhite.png"
+            alt="ITC logo"
+          >
+        </span>
+        <span class="brand-copy">Institute Technical Council</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link active" href="events.html">Events</a>
+        <a class="nav-link" href="team.html">Meet the Team</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section">
+        <div class="section-heading reveal">
+          <h1 class="page-title">Explore past and upcoming events organized by ITC.</h1>
+          <p class="hero-text body-copy narrow">
+            Highlights from the programs, sessions, and showcases that ITC hosts throughout
+            the year.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="event-grid" id="event-grid">
+          <article class="event-card reveal">
+            <h3 class="card-title">Arcano</h3>
+            <div class="event-meta">
+              <span class="event-meta-item">September 2025</span>
+              <span class="event-meta-item">Main Auditorium</span>
+            </div>
+            <p class="body-copy">A orientation event of BioX club. It is a crypt hunt bio quiz.</p>
+          </article>
+
+          <article class="event-card reveal delay-1">
+            <h3 class="card-title">Crime scene investigation</h3>
+            <div class="event-meta">
+              <span class="event-meta-item">October 2025</span>
+              <span class="event-meta-item">IITB campus</span>
+            </div>
+            <p class="body-copy">Flagship event of BioX where teams of three people dived into the thrilling world of forensic sciences.</p>
+          </article>
+
+          <article class="event-card reveal delay-2">
+            <h3 class="card-title">Astromania</h3>
+            <div class="event-meta">
+              <span class="event-meta-item">October 2025</span>
+              <span class="event-meta-item">Lecture hall</span>
+            </div>
+            <p class="body-copy">The biggest astronomy quiz in the insti held by Kriritka club.</p>
+          </article>
+
+          <article class="event-card reveal delay-3">
+            <h3 class="card-title">Strangazing trip</h3>
+            <div class="event-meta">
+              <span class="event-meta-item">All round the year</span>
+              <span class="event-meta-item">Outside campus</span>
+            </div>
+            <p class="body-copy">Krirtika takes interested student to various places for stragazing trips.</p>
+          </article>
+
+          <article class="event-card reveal">
+            <h3 class="card-title">Build Night</h3>
+            <div class="event-meta">
+              <span class="event-meta-item">May 2025</span>
+              <span class="event-meta-item">Maker Space</span>
+            </div>
+            <p class="body-copy">An evening session for shipping side projects with peer feedback, mentorship, and energy.</p>
+          </article>
+
+          <article class="event-card reveal delay-1">
+            <h3 class="card-title">Innovation Kickoff</h3>
+            <div class="event-meta">
+              <span class="event-meta-item">November 2025</span>
+              <span class="event-meta-item">Open Air Theatre</span>
+            </div>
+            <p class="body-copy">The opening event that introduced ITC initiatives, clubs, and collaborative pathways.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

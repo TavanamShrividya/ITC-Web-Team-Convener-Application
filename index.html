@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITC | Home</title>
+  <meta
+    name="description"
+    content="Simple multi-page ITC website with sections for home, about, events, team, and contact."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-body" data-page="home">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="ITC home">
+        <span class="brand-mark">
+          <img
+            class="brand-logo"
+            src="https://itc.gymkhana.iitb.ac.in/static/mainwebsite/ITClogoWhite.png"
+            alt="ITC logo"
+          >
+        </span>
+        <span class="brand-copy">Institute Technical Council</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="events.html">Events</a>
+        <a class="nav-link" href="team.html">Meet the Team</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <h1 class="hero-title">Welcome to the Institute Technical Council.</h1>
+          <p class="hero-text body-copy">
+            ITC brings students together through technology, creativity, collaboration, and
+            leadership. This website introduces the council and highlights what it does on campus.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="events.html">Explore Events</a>
+            <a class="button button-secondary" href="about.html">Learn About ITC</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section spotlight">
+        <div class="section-heading reveal">
+          <h2 class="section-title">TThe Institute Technical Council is responsible for all technical work of ITC.</h2>
+        </div>
+        <div class="overview-grid">
+          <article class="overview-card reveal">
+            <h3 class="card-title">Meet the Team</h3>
+            <p class="body-copy">View cabinet members and managers who help run ITC and its club initiatives.</p>
+          </article>
+          <article class="overview-card reveal delay-1">
+            <h3 class="card-title">Events</h3>
+            <p class="body-copy"> Learn about past events held by ITC inclduing GCs, workshops and alumni meets.</p>
+          </article>
+          <article class="overview-card reveal delay-3">
+            <h3 class="card-title">Contact</h3>
+            <p class="body-copy">Contact the team: send your name, email, and a message to ITC.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

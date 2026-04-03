@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact ITC | Let's Connect</title>
+  <meta
+    name="description"
+    content="Contact ITC through a responsive form for collaboration, questions, or event ideas."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="page-body" data-page="contact">
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="ITC home">
+        <span class="brand-mark">
+          <img
+            class="brand-logo"
+            src="https://itc.gymkhana.iitb.ac.in/static/mainwebsite/ITClogoWhite.png"
+            alt="ITC logo"
+          >
+        </span>
+        <span class="brand-copy">Institute Technical Council</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="events.html">Events</a>
+        <a class="nav-link" href="team.html">Meet the Team</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section">
+        <div class="section-heading reveal">
+          <h1 class="page-title">Contact ITC to know more about us.</h1>
+        </div>
+      </section>
+
+      <section class="section contact-layout">
+        <article class="contact-card reveal">
+          <h2 class="card-title">Reach out for questions, ideas, or collaboration.</h2>
+          <div class="contact-points">
+            <div class="contact-point">
+              <span class="contact-point-label">Email</span>
+              <strong class="contact-point-value">gsectech@iitb.ac.in</strong>
+            </div>
+            <div class="contact-point">
+              <span class="contact-point-label">Location</span>
+              <strong class="contact-point-value">Student Activity Center</strong>
+            </div>
+          </div>
+        </article>
+
+        <form class="contact-form reveal delay-1" id="contact-form" novalidate>
+          <label class="form-label" for="name">Name</label>
+          <input class="form-input" id="name" name="name" type="text" placeholder="Your full name" required>
+
+          <label class="form-label" for="email">Email</label>
+          <input class="form-input" id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label class="form-label" for="message">Message</label>
+          <textarea
+            class="form-textarea"
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Tell ITC how we can help."
+            required
+          ></textarea>
+
+          <button class="button button-primary" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
